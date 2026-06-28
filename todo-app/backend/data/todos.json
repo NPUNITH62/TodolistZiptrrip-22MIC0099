@@ -1,0 +1,12 @@
+[
+  {
+    "id": "54c0679b-fcc3-429d-8692-4f01f0e8c309",
+    "title": "DSA",
+    "description": "arrays,strings,linked list",
+    "priority": "high",
+    "dueDate": "2026-06-30",
+    "completed": true,
+    "createdAt": "2026-06-28T21:14:33.913Z",
+    "updatedAt": "2026-06-28T21:14:42.253Z"
+  }
+]
